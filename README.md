@@ -57,16 +57,3 @@ uploads/   첨부파일 저장 폴더
 | `comment` | 회원 게시판 댓글 |
 | `likes` | 회원 게시판 추천 기록 |
 
-## 실행 방법
-
-1. XAMPP 같은 PHP + MySQL(Apache) 환경을 준비하고, 프로젝트를 웹 루트(`htdocs` 등)에 둡니다.
-2. 예시 파일을 복사해 DB 접속 정보를 입력합니다.
-   ```bash
-   cp db/db_con.example.php db/db_con.php
-   ```
-   ```php
-   $con = mysqli_connect("localhost", "DB_USER", "DB_PASSWORD", "web");
-   ```
-3. MySQL에 데이터베이스와 위 5개 테이블(`users`, `freeboard`, `memboard`, `comment`, `likes`)을 만듭니다.
-4. `uploads/` 폴더에 웹 서버의 쓰기 권한을 줍니다.
-5. 브라우저에서 `main/index.php`로 접속합니다.
